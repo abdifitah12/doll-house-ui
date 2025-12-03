@@ -2,7 +2,7 @@ const makeupProducts = [
   {
     name: "Storybook Lashes: Travel Size Mascara Set",
     subtitle: "Mini Mascara Collection",
-    image: "/m1.png", // put your image in public/m1.png or change this path
+    image: "/b1.png", // put your image in public/m1.png or change this path
     rating: 5,
     reviews: 1,
     oldPrice: "$29.00",
@@ -11,7 +11,7 @@ const makeupProducts = [
   {
     name: "Dream A Little Dream: Blush & Lip Gloss Set",
     subtitle: "Cloud Crush Blush + Kissing Jelly Pair",
-    image: "/m2.png",
+    image: "/b2.png",
     rating: 0,
     reviews: 0,
     oldPrice: "$40.00",
@@ -20,7 +20,7 @@ const makeupProducts = [
   {
     name: "Fairytale Crush: Blush & Highlighter Set",
     subtitle: "Limited Edition Face Palette",
-    image: "/m3.png",
+    image: "/b3.png",
     rating: 0,
     reviews: 0,
     oldPrice: "$40.00",
@@ -29,7 +29,7 @@ const makeupProducts = [
   {
     name: "Kissing Jelly Twice Upon A Time Set",
     subtitle: "Limited Edition Lip Oil Gloss Duo",
-    image: "/m4.png",
+    image: "/b1.png",
     rating: 5,
     reviews: 490,
     oldPrice: "$29.00",
